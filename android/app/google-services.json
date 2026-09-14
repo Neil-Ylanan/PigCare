@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "793044082322",
+    "project_id": "pigcare-v1",
+    "storage_bucket": "pigcare-v1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:793044082322:android:23358029237ee04bca904b",
+        "android_client_info": {
+          "package_name": "com.example.hello_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAivIjZzLc1cTlH_7F3Oy-FvpOAGrA8yvo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
